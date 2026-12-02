@@ -1,0 +1,114 @@
+{
+  "metadata": {
+    "schema": "public-validation-v1",
+    "experiment": "beampattern_single",
+    "scene": {
+      "M": 16,
+      "snapshots": 20,
+      "desired_angle_deg": 0.0,
+      "signal_power": 1.0,
+      "total_sir_db": -10.0,
+      "num_mc": 500,
+      "test_seed": 2020,
+      "kind": "beampattern",
+      "snr_db": 0.0,
+      "interferer_angles_deg": [
+        -10.0
+      ],
+      "interference_ratio_mode": "fixed",
+      "interference_ratios": [
+        1.0
+      ]
+    },
+    "scene_signature": "b6ea541268d62aaf5f661aa75e2ca06759672f3880935043e1c39375e54e71f9",
+    "evaluated_num_mc": 500,
+    "ours_source": "precomputed_output_beam_weights",
+    "batch_size": 128,
+    "computation_device": "cpu",
+    "pytorch_version": "2.11.0+cu130",
+    "diagonal_loading": {
+      "Optimal": 0.0,
+      "MVDR": 1.8,
+      "1-Bit MVDR": 1.5,
+      "Arcsine Law + MVDR": 2.0
+    },
+    "gsc": {
+      "hq_step_size": 0.1,
+      "one_bit_step_size": 0.1,
+      "hq_diagonal_loading": 1.0,
+      "one_bit_diagonal_loading": 0.01,
+      "arcsine_diagonal_loading": 2.15,
+      "epsilon": 1e-08,
+      "passes": 1
+    },
+    "pattern_sample_id": 0,
+    "pattern_normalization": "maximum over the full [-90,90] degree grid",
+    "statistics": "mean of per-trial output SINR in dB; sample SD uses N-1",
+    "scope": "Fixed-scene output verification, not independent neural-network inference."
+  },
+  "summary": [
+    {
+      "input_snr_db": 0.0,
+      "method": "Optimal",
+      "num_mc": 500,
+      "mean_sinr_db": 11.830925941467285,
+      "std_sinr_db": 0.0
+    },
+    {
+      "input_snr_db": 0.0,
+      "method": "CBF",
+      "num_mc": 500,
+      "mean_sinr_db": 2.6913585662841797,
+      "std_sinr_db": 0.0
+    },
+    {
+      "input_snr_db": 0.0,
+      "method": "HQ-GSC-NLMS",
+      "num_mc": 500,
+      "mean_sinr_db": 8.555085717201234,
+      "std_sinr_db": 2.1070806063788967
+    },
+    {
+      "input_snr_db": 0.0,
+      "method": "1BQ-GSC-NLMS",
+      "num_mc": 500,
+      "mean_sinr_db": 9.354012084960937,
+      "std_sinr_db": 1.6128831257250769
+    },
+    {
+      "input_snr_db": 0.0,
+      "method": "Arc-GSC",
+      "num_mc": 500,
+      "mean_sinr_db": 9.93996572303772,
+      "std_sinr_db": 1.2170004940825727
+    },
+    {
+      "input_snr_db": 0.0,
+      "method": "MVDR",
+      "num_mc": 500,
+      "mean_sinr_db": 9.673670130729676,
+      "std_sinr_db": 1.4958932758609154
+    },
+    {
+      "input_snr_db": 0.0,
+      "method": "1-Bit MVDR",
+      "num_mc": 500,
+      "mean_sinr_db": 9.797996634483338,
+      "std_sinr_db": 1.2435070593921156
+    },
+    {
+      "input_snr_db": 0.0,
+      "method": "Arcsine Law + MVDR",
+      "num_mc": 500,
+      "mean_sinr_db": 9.945001833915711,
+      "std_sinr_db": 1.208665595925135
+    },
+    {
+      "input_snr_db": 0.0,
+      "method": "Ours",
+      "num_mc": 500,
+      "mean_sinr_db": 11.775547409057618,
+      "std_sinr_db": 0.2648554731953132
+    }
+  ]
+}

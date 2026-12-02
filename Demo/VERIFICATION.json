@@ -1,0 +1,48 @@
+{
+  "status": "passed",
+  "date": "2026-12-02",
+  "pytorch_version": "2.11.0+cu130",
+  "generated_scenes": 4500,
+  "experiments": {
+    "beampattern_single": {
+      "max_input_difference": 0.0,
+      "max_baseline_weight_difference": 0.0,
+      "max_mean_sinr_difference_db": 0.0,
+      "max_beampattern_difference_db": 0.0
+    },
+    "beampattern_double": {
+      "max_input_difference": 0.0,
+      "max_baseline_weight_difference": 0.0,
+      "max_mean_sinr_difference_db": 0.0,
+      "max_beampattern_difference_db": 0.0
+    },
+    "sinr_snr": {
+      "max_input_difference": 0.0,
+      "max_baseline_weight_difference": 0.0,
+      "max_mean_sinr_difference_db": 0.0
+    }
+  },
+  "checks": {
+    "changed_scene_rejected": true,
+    "changed_input_rejected": true,
+    "public_source_and_reference_schema_scan": true,
+    "no_zoom_outputs": true,
+    "isolated_directory_all_three_experiments": true,
+    "different_batch_size_matches_reference": true,
+    "baselines_without_reference_data": true,
+    "missing_reference_rejected": true,
+    "damaged_reference_rejected": true
+  },
+  "stored_snr_result_max_differences_db": {
+    "Optimal": 2.2476196289034078e-05,
+    "CBF": 6.771087646129104e-07,
+    "HQ-GSC-NLMS": 2.7956962576070055e-06,
+    "1BQ-GSC-NLMS": 3.486633300298081e-06,
+    "Arc-GSC": 3.622531890457026e-06,
+    "MVDR": 3.3426284797855033e-06,
+    "1-Bit MVDR": 3.5185813889171413e-06,
+    "Arcsine Law + MVDR": 3.2882690437219253e-06,
+    "Ours": 7.372856140719364e-06
+  },
+  "stored_single_interferer_max_sinr_difference_db": 4.234313966122727e-07
+}

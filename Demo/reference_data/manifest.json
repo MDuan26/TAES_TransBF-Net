@@ -1,0 +1,101 @@
+{
+  "schema": "beam-output-reference-v1",
+  "description": "Final output beam vectors only; no neural parameters.",
+  "generator_pytorch_version": "2.11.0+cu130",
+  "experiments": {
+    "beampattern_single": {
+      "scene_signature": "b6ea541268d62aaf5f661aa75e2ca06759672f3880935043e1c39375e54e71f9",
+      "scene": {
+        "M": 16,
+        "snapshots": 20,
+        "desired_angle_deg": 0.0,
+        "signal_power": 1.0,
+        "total_sir_db": -10.0,
+        "num_mc": 500,
+        "test_seed": 2020,
+        "kind": "beampattern",
+        "snr_db": 0.0,
+        "interferer_angles_deg": [
+          -10.0
+        ],
+        "interference_ratio_mode": "fixed",
+        "interference_ratios": [
+          1.0
+        ]
+      },
+      "sha256": "e22c2d4154527a9454a19b8cac4ec6bcec6c1b7d254e784d9bbbd73e4871644f",
+      "num_samples": 500,
+      "snr_points": [
+        0.0
+      ]
+    },
+    "beampattern_double": {
+      "scene_signature": "1fe67dfae163f1cfbe0b49798d75f3800aa68774a6f2cbeabd1ffe2d26dc8192",
+      "scene": {
+        "M": 16,
+        "snapshots": 20,
+        "desired_angle_deg": 0.0,
+        "signal_power": 1.0,
+        "total_sir_db": -10.0,
+        "num_mc": 500,
+        "test_seed": 2020,
+        "kind": "beampattern",
+        "snr_db": 0.0,
+        "interferer_angles_deg": [
+          -10.0,
+          16.0
+        ],
+        "interference_ratio_mode": "fixed",
+        "interference_ratios": [
+          1.0,
+          1.0
+        ]
+      },
+      "sha256": "0adda01a8afd5dc8278363db3d0fb1b9f5713b84e2c0c666fa0500362a36a935",
+      "num_samples": 500,
+      "snr_points": [
+        0.0
+      ]
+    },
+    "sinr_snr": {
+      "scene_signature": "46e112e73f8ce08463946055c0aa0644fa378121b094b4f3d8f9d6c054cc6b44",
+      "scene": {
+        "M": 16,
+        "snapshots": 20,
+        "desired_angle_deg": 0.0,
+        "signal_power": 1.0,
+        "total_sir_db": -10.0,
+        "num_mc": 500,
+        "test_seed": 2020,
+        "kind": "snr",
+        "interferer_angles_deg": [
+          -10.0,
+          16.0
+        ],
+        "interference_ratio_mode": "random",
+        "random_ratio_alpha": 1.0,
+        "rng_offset": 1100000,
+        "snr_values": [
+          -20.0,
+          -15.0,
+          -10.0,
+          -5.0,
+          0.0,
+          5.0,
+          10.0
+        ]
+      },
+      "sha256": "a0da01f3a62e532939beb038ca8bcd93ea1b269549efe9ad2dac90f3e09cb35f",
+      "num_samples": 500,
+      "snr_points": [
+        -20.0,
+        -15.0,
+        -10.0,
+        -5.0,
+        0.0,
+        5.0,
+        10.0
+      ]
+    }
+  }
+}

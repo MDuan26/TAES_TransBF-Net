@@ -1,5 +1,4 @@
-Validation scripts for two beampattern scenarios and output SINR versus input SNR. Classical baselines are recomputed; `Ours` uses the supplied output beam weights for fixed scenarios. Network code and model parameters are not included.
-
+Validation scripts for two beampattern scenarios and output SINR versus input SNR. Classical baselines are recomputed; `Ours` uses the supplied output beam weights for fixed scenarios. 
 ## Installation and Usage
 
 Use Python 3.10 or later with the dependencies in `requirements.txt`. Computation runs on the CPU; a GPU and MATLAB are not required. Keep `reference_data/` alongside the scripts.

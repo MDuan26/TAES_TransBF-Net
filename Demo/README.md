@@ -1,8 +1,6 @@
-# VF7-demo: Public Validation Scripts
+# Demo: Public Validation Scripts
 
-This directory validates three fixed beamforming experiments. The scripts recompute the classical baselines. For `Ours`, they load the supplied output beam weights for each sample and recompute the beampatterns and output SINR. No network definitions, neural network parameters, training code, or model checkpoints are included.
-
-This is **output verification for fixed scenarios**, not independent execution of neural network inference. It does not validate the training process or model performance on arbitrary new scenarios. The supplied vectors `w` are array beamforming weights, not trainable neural network parameters.
+This directory validates three fixed beamforming experiments. The scripts recompute the classical baselines. For `Ours`, they load the supplied output beam weights for each sample and recompute the beampatterns and output SINR.
 
 ## Running the Scripts
 
@@ -12,8 +10,6 @@ Use Python 3.10 or later and run the following commands from this directory:
 python -m pip install -r requirements.txt
 python run_validation.py
 ```
-
-On the development machine, the existing `MinGPU` environment can be activated with `conda activate MinGPU`. The default Anaconda environment on that machine does not have PyTorch installed. Validation runs on the CPU and does not require CUDA or a GPU.
 
 All default input and output paths are resolved relative to this directory, regardless of the working directory used to launch the scripts. Reference outputs were generated with PyTorch 2.11.0, so this version is pinned in the requirements. Strict input hash checks may reject differing inputs generated on other platforms or with different numerical libraries. If a mismatch occurs, use a compatible environment or regenerate matching reference data rather than bypassing the checks.
 
@@ -43,14 +39,12 @@ Shared settings: an ideal uniform linear array (ULA) with half-wavelength spacin
 | Experiment | Interference angles | Input SNR | Interference power allocation |
 |---|---|---|---|
 | `beampattern_single` | −10° | 0 dB | One interferer with power 10 |
-| `beampattern_double` | −10°, 16° | 0 dB | Fixed 1:1 ratio, with power 5 per interferer |
-| `sinr_snr` | −10°, 16° | −20 to 10 dB in 5 dB steps | Random Dirichlet(1,1) ratios per sample, with total interference power 10 |
+| `beampattern_double` | −10°, 16° | 0 dB | Fixed 1:1 ratio|
+| `sinr_snr` | −10°, 16° | −20 to 10 dB in 5 dB steps | total interference power 10 |
 
 Both beampattern experiments use the predetermined **sample_id=0** for their respective scenarios; samples are not selected based on performance. Each beampattern covers −90° to 90° with 361 points. Each curve is normalized by its maximum response over this full angular grid and displayed from −70 to 0 dB. No zoomed views are generated.
 
 For a given MC sample, the SNR sweep shares the underlying signal, interference, and noise waveforms, as well as the interference power ratios, across all SNR points. Only the noise amplitude changes. At each point, output SINR is computed in dB for each sample and then averaged arithmetically. `std_sinr_db` is the sample standard deviation with an N−1 denominator. The chart displays means only; standard deviations are retained in the data tables.
-
-To reproduce the experiments saved by the original unified runner, the SNR waveform seed is `2020 + 1100000 + sample_id`, and the power-ratio seed adds another `2000000`. This offset is explicit in `settings.py`, so separating the experiment into a standalone script preserves the original random samples.
 
 The metric is `SINR = P_s * |w^H a_s|^2 / (w^H R_in_true w)`, followed by conversion to dB. The Optimal baseline uses the true interference-plus-noise covariance as an ideal reference.
 

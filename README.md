@@ -1,7 +1,5 @@
 # TAES_TransBF-Net
-Validation for TAES, tiltled "Transformer-Based Beamforming Network from One-Bit Measurements"
-
-Validation scripts for two beampattern scenarios and output SINR versus input SNR.
+Validation scripts for the TAES paper titled “Transformer-Based Beamforming Network from One-Bit Measurements” cover two beampattern scenarios and evaluate the output SINR versus the input SNR.
 
 # The investigation of beampattern
 The beampattern is evaluated with M=16, N=20, SNR = 0 dB and SIR = -10 dB, where the desired direction is set at 0°.

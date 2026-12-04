@@ -3,7 +3,7 @@
 Validation scripts for the TAES paper titled “Transformer-Based Beamforming Network from One-Bit Measurements” cover two beampattern scenarios and evaluate the output SINR versus the input SNR.
 
 # Single Interference
-The beamforming performance is evaluated under the settings of M=16, N=20, SNR = −5 dB, and SIR = −10 dB. The desired signal direction is set to 0°, while the interference direction is fixed at −10°.
+The beamforming performance is evaluated under the settings of M = 16, N = 20, SNR = −5 dB, and SIR = −10 dB. The desired signal direction is set to 0°, while the interference direction is fixed at −10°.
 
 As shown in Fig. 1, the proposed beamformer achieves a deeper null in the interference direction than the optimal MVDR beamformer. 
 However, its output SINR is lower than that of the optimal beamformer, as presented in Fig. 2. 
@@ -24,8 +24,8 @@ In fact, its output SINR cannot exceed that of the optimal MVDR beamformer under
 </p>
 
 # Two Interference
-The beamforming is evaluated with M=16, N=20, and SIR = -10 dB, where the desired direction is set at 0°.
-The two interference is fixed at −10° and −16°.
+The beamforming is evaluated with M = 16, N = 20, and SIR = -10 dB, where the desired direction is set at 0°.
+The two interference is fixed at −10° and 16°.
 <p align="center">
   <img width="751" height="451" alt="BP_-10_16" src="https://github.com/user-attachments/assets/1df969a9-9bd2-4fc4-8c96-c21d3026d702" />
   <br>
